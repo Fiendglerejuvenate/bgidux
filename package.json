@@ -1,0 +1,29 @@
+{
+  "name": "tenure-weighted-fees",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Uniswap v4 hook (Solidity, Foundry) that skims a slice of each swap into a pot shared by liquidity weighted by how long each position has stayed. Unaudited.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/tenure-weighted-fees.git"
+  },
+  "homepage": "https://tenure-weighted-fees.pages.dev",
+  "keywords": [
+    "uniswap",
+    "uniswap-v4",
+    "uniswap-hooks",
+    "defi",
+    "amm",
+    "solidity",
+    "foundry",
+    "liquidity-provider",
+    "jit-liquidity",
+    "lp-rewards"
+  ],
+  "scripts": {
+    "build": "node web/build.mjs",
+    "contracts:build": "forge build",
+    "contracts:test": "forge test"
+  }
+}
